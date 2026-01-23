@@ -80,8 +80,8 @@ public class EmployeeServiceImpl implements EmployeeService {
         employeeEntity.setFirstName(employee.getFirstName());
         employeeEntity.setLastName(employee.getLastName());
         employeeEntity.setEmail(employee.getEmail());
-        employeeEntity.setDepartmentId(employee.getDepartmentId());
-        employeeEntity.setRoleId(employee.getRoleId());
+        employeeEntity.setDepartment(employee.getDepartment());
+        employeeEntity.setRole(employee.getRole());
         repository.save(employeeEntity);
         return "Updated Successfully!";
     }
